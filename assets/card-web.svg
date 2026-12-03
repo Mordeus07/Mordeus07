@@ -1,28 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230" role="img" aria-label="Web experiences: Animated, fast websites for real businesses, built with React, TypeScript and GSAP.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111827"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.12" cy="0.2" r="0.7">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x="1" y="1" width="558" height="228" rx="18" fill="url(#bg)"/>
-  <rect x="1" y="1" width="558" height="228" rx="18" fill="url(#glow)"/>
-  <rect x="1" y="1" width="558" height="228" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
-  <rect x="1" y="1" width="558" height="228" rx="18" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" pathLength="1000" stroke-dasharray="140 860">
-    <animate attributeName="stroke-dashoffset" dur="6s" repeatCount="indefinite" values="0;-1000"/>
-  </rect>
-  <g transform="translate(36 34)">
-    <circle cx="32" cy="32" r="32" fill="#38bdf8" fill-opacity="0.12"/>
-    <circle cx="32" cy="32" r="32" fill="none" stroke="#38bdf8" stroke-width="1.5">
-      <animate attributeName="r" dur="2.8s" repeatCount="indefinite" values="32;46" />
-      <animate attributeName="stroke-opacity" dur="2.8s" repeatCount="indefinite" values="0.6;0"/>
-    </circle>
-    <g transform="translate(8 8)" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" color="#38bdf8"><rect x="2" y="4" width="44" height="36" rx="5"/><path d="M2 13h44"/><path d="M18 21l-6 6 6 6M30 21l6 6-6 6M26 19l-4 16"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-label="Web experiences: Animated, fast websites for real businesses, built with React, TypeScript and GSAP.">
+  <rect x="12" y="12" width="564" height="234" rx="20" fill="#111111"/>
+  <rect x="4" y="4" width="564" height="234" rx="20" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+  <g transform="translate(32 30)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="5s" begin="0s" repeatCount="indefinite" keyTimes="0;0.04;0.08;0.12;1" values="0 0;0 -6;0 0;0 -2;0 0"/>
+      <rect width="60" height="60" rx="14" fill="#9cc9ff" stroke="#111111" stroke-width="3"/>
+      <g transform="translate(10 10)" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="34" height="28" rx="4"/><path d="M3 13h34"/><path d="M15 19l-4 4 4 4M25 19l4 4-4 4"/></g>
+    </g>
   </g>
-  <text x="122" y="76" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">Web experiences</text>
-  <text x="36" y="136" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#9ca3af">Animated, fast websites for real businesses,</text>
-  <text x="36" y="164" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#9ca3af">built with React, TypeScript and GSAP.</text>
-  <text x="36" y="204" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#38bdf8">react · typescript · tailwind · gsap</text>
+  <text x="110" y="72" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="900" fill="#111111">Web experiences</text>
+  <g transform="translate(408 24)">
+    <rect width="140" height="68" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+    <path d="M0 16h140" stroke="#111111" stroke-width="2.5"/>
+    <circle cx="11" cy="8" r="3" fill="#f04848" stroke="#111111" stroke-width="1.5"/>
+    <circle cx="21" cy="8" r="3" fill="#ffd23f" stroke="#111111" stroke-width="1.5"/>
+    <circle cx="31" cy="8" r="3" fill="#c5f135" stroke="#111111" stroke-width="1.5"/>
+    <rect x="10" y="24" height="9" rx="4.5" fill="#9cc9ff" width="0">
+      <animate attributeName="width" dur="5s" repeatCount="indefinite" keyTimes="0;0.04;0.11;0.92;0.96;1" values="0;0;70;70;0;0"/>
+    </rect>
+    <rect x="10" y="38" height="6" rx="3" fill="#d4d4d8" width="0">
+      <animate attributeName="width" dur="5s" repeatCount="indefinite" keyTimes="0;0.12;0.19;0.92;0.96;1" values="0;0;116;116;0;0"/>
+    </rect>
+    <rect x="10" y="49" height="6" rx="3" fill="#d4d4d8" width="0">
+      <animate attributeName="width" dur="5s" repeatCount="indefinite" keyTimes="0;0.18;0.25;0.92;0.96;1" values="0;0;92;92;0;0"/>
+    </rect>
+    <g>
+      <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.26;0.92" values="0;1;0"/>
+      <rect x="94" y="45" width="36" height="16" rx="8" fill="#c5f135" stroke="#111111" stroke-width="2">
+        <animate attributeName="fill" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.56" values="#c5f135;#111111;#c5f135"/>
+      </rect>
+    </g>
+    <path d="M0 0v15l4.2-4 3 7 2.6-1.1-3-6.8h5.8z" fill="#ffffff" stroke="#111111" stroke-width="1.6" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;0.3;0.48;0.5;0.56;0.9;1" values="40 70;40 70;108 50;108 52;108 50;108 50;40 70" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </path>
+  </g>
+  <text x="32" y="128" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#3f3f46">Animated, fast websites for real businesses,</text>
+  <text x="32" y="158" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#3f3f46">built with React, TypeScript and GSAP.</text>
+  <rect x="32" y="184" width="78" height="34" rx="17" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+  <text x="47" y="206.76" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" fill="#111111" textLength="48" lengthAdjust="spacingAndGlyphs">react</text>
+  <rect x="120" y="184" width="126" height="34" rx="17" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+  <text x="135" y="206.76" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" fill="#111111" textLength="96" lengthAdjust="spacingAndGlyphs">typescript</text>
+  <rect x="256" y="184" width="68.4" height="34" rx="17" fill="#c5f135" stroke="#111111" stroke-width="2.5"/>
+  <text x="271" y="206.76" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" fill="#111111" textLength="38.4" lengthAdjust="spacingAndGlyphs">gsap</text>
 </svg>
