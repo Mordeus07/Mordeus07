@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Animated waves">
+  <defs>
+    <linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="0.5" stop-color="#06b6d4"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="120" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <path d="M0 52 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 q75 -26 150 0 t150 0 V120 H0 Z" fill="url(#w)" opacity="0.25"><animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" values="0 0;-300 0"/></path>
+    <path d="M0 66 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 q75 -20 150 0 t150 0 V120 H0 Z" fill="url(#w)" opacity="0.4"><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="-300 0;0 0"/></path>
+    <path d="M0 82 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 q75 -14 150 0 t150 0 V120 H0 Z" fill="url(#w)" opacity="0.85"><animateTransform attributeName="transform" type="translate" dur="4.5s" repeatCount="indefinite" values="0 0;-300 0"/></path>
+  </g>
+</svg>
